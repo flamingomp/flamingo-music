@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">Ascolta i brani sul tuo iPhone o riproducili da NAS, Jellyfin o Navidrome. Non serve un account Flamingo.</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="Riproduci" data-play="Riproduci" data-pause="Pausa">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">Prova stereo <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">Prova stereo</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>Aiuto</h2><p class="path">Impostazioni → Libreria → Aggiungi musica</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">Indica il modello di iPhone, le versioni di iOS e dell’app e cosa è successo. Non inviare password né indirizzi di server privati.</p></div>
-   <div><details><summary>Trasferisci dal computer</summary><p>Collega entrambi i dispositivi alla stessa rete Wi-Fi affidabile. Sul computer apri l’indirizzo mostrato sull’iPhone e scegli i file. Tieni aperta la schermata di trasferimento fino alla fine.</p></details><details><summary>Aggiungi cartella</summary><p>I brani aggiunti vengono copiati in Flamingo. Se aggiungi una cartella, i file restano dove sono. Se la sposti, aggiungila di nuovo.</p></details><details><summary>Connetti al server</summary><p>Scegli SMB, WebDAV, Jellyfin o Subsonic per Navidrome. Inserisci l’indirizzo del server e accedi. Per un server domestico, consenti l’accesso alla rete locale.</p></details><details><summary>Prova stereo</summary><p>Abbassa il volume prima di iniziare. Sentirai il canale sinistro per quattro secondi, poi il destro per altri quattro e infine la musica in stereo.</p></details></div>
+   <div><details><summary>Trasferisci dal computer</summary><p>Collega entrambi i dispositivi alla stessa rete Wi-Fi affidabile. Sul computer apri l’indirizzo mostrato sull’iPhone e scegli i file. Tieni aperta la schermata di trasferimento fino alla fine.</p></details><details><summary>Aggiungi cartella</summary><p>I brani aggiunti vengono copiati in Flamingo. Se aggiungi una cartella, i file restano dove sono. Se la sposti, aggiungila di nuovo.</p></details><details><summary>Connetti al server</summary><p>Scegli SMB, WebDAV, Jellyfin o Subsonic per Navidrome. Inserisci l’indirizzo del server e accedi. Per un server domestico, consenti l’accesso alla rete locale.</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>Licenze open source</h2><p class="path">Impostazioni → Info → Licenze open source</p></div>

@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">iPhoneに保存した曲をそのまま再生。NAS、Jellyfin、Navidromeの音楽も聴けます。Flamingoのアカウント登録は不要です。</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="再生" data-play="再生" data-pause="一時停止">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">ステレオテスト <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">ステレオテスト</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>使い方</h2><p class="path">設定 → ライブラリ → 音楽を追加</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">iPhoneの機種、iOSとアプリのバージョン、問題が起きたときの状況をお知らせください。パスワードや個人のサーバーアドレスは送らないでください。</p></div>
-   <div><details><summary>パソコンから転送</summary><p>iPhoneとパソコンを同じ信頼できるWi-Fiに接続します。iPhoneに表示されたアドレスをパソコンのブラウザで開き、ファイルを選びます。転送が終わるまで転送画面を開いたままにしてください。</p></details><details><summary>フォルダを追加</summary><p>曲を追加するとFlamingoにコピーされます。フォルダを追加すると元の場所から読み込みます。フォルダを移動した場合は追加し直してください。</p></details><details><summary>サーバーに接続</summary><p>SMB、WebDAV、Jellyfinから選びます。Navidromeの場合はSubsonicを選びます。サーバーのアドレスを入力してログインしてください。自宅のサーバーを使うにはローカルネットワークへのアクセスを許可します。</p></details><details><summary>ステレオテスト</summary><p>音量を下げてから再生してください。最初の4秒は左、次の4秒は右から音が出ます。そのあとステレオで音楽が流れます。</p></details></div>
+   <div><details><summary>パソコンから転送</summary><p>iPhoneとパソコンを同じ信頼できるWi-Fiに接続します。iPhoneに表示されたアドレスをパソコンのブラウザで開き、ファイルを選びます。転送が終わるまで転送画面を開いたままにしてください。</p></details><details><summary>フォルダを追加</summary><p>曲を追加するとFlamingoにコピーされます。フォルダを追加すると元の場所から読み込みます。フォルダを移動した場合は追加し直してください。</p></details><details><summary>サーバーに接続</summary><p>SMB、WebDAV、Jellyfinから選びます。Navidromeの場合はSubsonicを選びます。サーバーのアドレスを入力してログインしてください。自宅のサーバーを使うにはローカルネットワークへのアクセスを許可します。</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>オープンソースライセンス</h2><p class="path">設定 → 情報 → オープンソースライセンス</p></div>

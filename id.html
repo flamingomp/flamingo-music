@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">Putar musik dari iPhone, NAS, Jellyfin, atau Navidrome. Anda tidak perlu membuat akun Flamingo.</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="Putar" data-play="Putar" data-pause="Jeda">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">Uji stereo <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">Uji stereo</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>Bantuan</h2><p class="path">Pengaturan → Pustaka → Tambahkan musik</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">Sertakan model iPhone, versi iOS dan aplikasi, serta masalah yang terjadi. Jangan kirim kata sandi atau alamat server pribadi.</p></div>
-   <div><details><summary>Transfer dari komputer</summary><p>Hubungkan kedua perangkat ke jaringan Wi-Fi tepercaya yang sama. Buka alamat yang ditampilkan di iPhone lewat komputer dan pilih berkas. Biarkan layar transfer terbuka hingga selesai.</p></details><details><summary>Tambah folder</summary><p>Lagu yang ditambahkan disalin ke Flamingo. Jika Anda menambahkan folder, berkas tetap di lokasi asal. Tambahkan lagi folder jika Anda memindahkannya.</p></details><details><summary>Hubungkan ke Server</summary><p>Pilih SMB, WebDAV, Jellyfin, atau Subsonic untuk Navidrome. Masukkan alamat server lalu masuk. Izinkan akses jaringan lokal untuk server di rumah.</p></details><details><summary>Uji stereo</summary><p>Kecilkan volume sebelum memutar. Anda akan mendengar kanal kiri selama empat detik, kanal kanan selama empat detik, lalu musik stereo.</p></details></div>
+   <div><details><summary>Transfer dari komputer</summary><p>Hubungkan kedua perangkat ke jaringan Wi-Fi tepercaya yang sama. Buka alamat yang ditampilkan di iPhone lewat komputer dan pilih berkas. Biarkan layar transfer terbuka hingga selesai.</p></details><details><summary>Tambah folder</summary><p>Lagu yang ditambahkan disalin ke Flamingo. Jika Anda menambahkan folder, berkas tetap di lokasi asal. Tambahkan lagi folder jika Anda memindahkannya.</p></details><details><summary>Hubungkan ke Server</summary><p>Pilih SMB, WebDAV, Jellyfin, atau Subsonic untuk Navidrome. Masukkan alamat server lalu masuk. Izinkan akses jaringan lokal untuk server di rumah.</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>Lisensi sumber terbuka</h2><p class="path">Pengaturan → Tentang → Lisensi sumber terbuka</p></div>

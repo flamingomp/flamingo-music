@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">استمع إلى الموسيقى المحفوظة على جهاز iPhone أو شغّلها من NAS أو Jellyfin أو Navidrome. لا تحتاج إلى حساب Flamingo.</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="تشغيل" data-play="تشغيل" data-pause="إيقاف مؤقت">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">اختبار الصوت المجسم <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">اختبار الصوت المجسم</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>المساعدة</h2><p class="path">الإعدادات ← المكتبة ← إضافة موسيقى</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">اذكر طراز iPhone وإصداري iOS والتطبيق وما حدث. لا ترسل كلمات المرور أو عناوين الخوادم الخاصة.</p></div>
-   <div><details><summary>النقل من الكمبيوتر</summary><p>صِل الجهازين بشبكة Wi-Fi موثوقة واحدة. افتح على الكمبيوتر العنوان المعروض على جهاز iPhone واختر الملفات. أبقِ شاشة النقل مفتوحة حتى الانتهاء.</p></details><details><summary>إضافة مجلد</summary><p>عند إضافة أغانٍ، تُنسخ إلى Flamingo. وعند إضافة مجلد، تبقى الملفات في مكانها. إذا نقلت المجلد فأضِفه من جديد.</p></details><details><summary>الاتصال بالخادم</summary><p>اختر SMB أو WebDAV أو Jellyfin، أو اختر Subsonic لخادم Navidrome. أدخل عنوان الخادم وسجّل الدخول. اسمح بالوصول إلى الشبكة المحلية إذا كان الخادم في منزلك.</p></details><details><summary>اختبار الصوت المجسم</summary><p>اخفض مستوى الصوت قبل التشغيل. ستسمع القناة اليسرى لأربع ثوانٍ، ثم اليمنى لأربع ثوانٍ، ثم موسيقى بصوت مجسم.</p></details></div>
+   <div><details><summary>النقل من الكمبيوتر</summary><p>صِل الجهازين بشبكة Wi-Fi موثوقة واحدة. افتح على الكمبيوتر العنوان المعروض على جهاز iPhone واختر الملفات. أبقِ شاشة النقل مفتوحة حتى الانتهاء.</p></details><details><summary>إضافة مجلد</summary><p>عند إضافة أغانٍ، تُنسخ إلى Flamingo. وعند إضافة مجلد، تبقى الملفات في مكانها. إذا نقلت المجلد فأضِفه من جديد.</p></details><details><summary>الاتصال بالخادم</summary><p>اختر SMB أو WebDAV أو Jellyfin، أو اختر Subsonic لخادم Navidrome. أدخل عنوان الخادم وسجّل الدخول. اسمح بالوصول إلى الشبكة المحلية إذا كان الخادم في منزلك.</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>تراخيص البرمجيات مفتوحة المصدر</h2><p class="path">الإعدادات ← حول ← تراخيص البرمجيات مفتوحة المصدر</p></div>

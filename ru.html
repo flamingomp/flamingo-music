@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">Слушайте музыку с iPhone, сетевого диска, Jellyfin или Navidrome. Аккаунт Flamingo не нужен.</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="Играть" data-play="Играть" data-pause="Пауза">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">Проверка стерео <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">Проверка стерео</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>Помощь</h2><p class="path">Настройки → Медиатека → Добавить музыку</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">Укажите модель iPhone, версии iOS и приложения и опишите проблему. Не отправляйте пароли и адреса частных серверов.</p></div>
-   <div><details><summary>Передать с компьютера</summary><p>Подключите оба устройства к одной доверенной сети Wi-Fi. На компьютере откройте адрес с экрана iPhone и выберите файлы. Не закрывайте экран передачи до её завершения.</p></details><details><summary>Добавить папку</summary><p>При добавлении песен они копируются в Flamingo. При добавлении папки файлы остаются на месте. Если вы переместили папку, добавьте её снова.</p></details><details><summary>Подключиться к серверу</summary><p>Выберите SMB, WebDAV, Jellyfin или Subsonic для Navidrome. Введите адрес сервера и войдите в систему. Для домашнего сервера разрешите доступ к локальной сети.</p></details><details><summary>Проверка стерео</summary><p>Убавьте громкость перед запуском. Первые четыре секунды звучит левый канал, следующие четыре — правый, затем играет музыка в стерео.</p></details></div>
+   <div><details><summary>Передать с компьютера</summary><p>Подключите оба устройства к одной доверенной сети Wi-Fi. На компьютере откройте адрес с экрана iPhone и выберите файлы. Не закрывайте экран передачи до её завершения.</p></details><details><summary>Добавить папку</summary><p>При добавлении песен они копируются в Flamingo. При добавлении папки файлы остаются на месте. Если вы переместили папку, добавьте её снова.</p></details><details><summary>Подключиться к серверу</summary><p>Выберите SMB, WebDAV, Jellyfin или Subsonic для Navidrome. Введите адрес сервера и войдите в систему. Для домашнего сервера разрешите доступ к локальной сети.</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>Лицензии открытого ПО</h2><p class="path">Настройки → О программе → Лицензии открытого ПО</p></div>

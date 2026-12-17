@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">ฟังเพลงที่เก็บไว้ใน iPhone หรือสตรีมจาก NAS, Jellyfin หรือ Navidrome ได้โดยไม่ต้องสมัครบัญชี Flamingo</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="เล่น" data-play="เล่น" data-pause="หยุดชั่วคราว">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">ทดสอบเสียงสเตอริโอ <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">ทดสอบเสียงสเตอริโอ</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>วิธีใช้</h2><p class="path">การตั้งค่า → คลังเพลง → เพิ่มเพลง</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">ระบุรุ่น iPhone เวอร์ชัน iOS เวอร์ชันแอป และปัญหาที่พบ อย่าส่งรหัสผ่านหรือที่อยู่เซิร์ฟเวอร์ส่วนตัว</p></div>
-   <div><details><summary>ส่งจากคอมพิวเตอร์</summary><p>เชื่อมต่ออุปกรณ์ทั้งสองกับเครือข่าย Wi-Fi เดียวกันที่เชื่อถือได้ เปิดที่อยู่ที่แสดงบน iPhone ในเบราว์เซอร์ของคอมพิวเตอร์แล้วเลือกไฟล์ เปิดหน้าจอถ่ายโอนค้างไว้จนเสร็จ</p></details><details><summary>เพิ่มโฟลเดอร์</summary><p>เมื่อเพิ่มเพลง ระบบจะคัดลอกไฟล์ไปยัง Flamingo หากเพิ่มโฟลเดอร์ ไฟล์จะอยู่ที่เดิม หากย้ายโฟลเดอร์ โปรดเพิ่มอีกครั้ง</p></details><details><summary>เชื่อมต่อเซิร์ฟเวอร์</summary><p>เลือก SMB, WebDAV, Jellyfin หรือเลือก Subsonic สำหรับ Navidrome ป้อนที่อยู่เซิร์ฟเวอร์แล้วลงชื่อเข้าใช้ หากใช้เซิร์ฟเวอร์ที่บ้าน โปรดอนุญาตให้เข้าถึงเครือข่ายภายใน</p></details><details><summary>ทดสอบเสียงสเตอริโอ</summary><p>ลดระดับเสียงก่อนกดเล่น คุณจะได้ยินเสียงจากด้านซ้ายสี่วินาที ด้านขวาสี่วินาที แล้วจึงได้ยินเพลงแบบสเตอริโอ</p></details></div>
+   <div><details><summary>ส่งจากคอมพิวเตอร์</summary><p>เชื่อมต่ออุปกรณ์ทั้งสองกับเครือข่าย Wi-Fi เดียวกันที่เชื่อถือได้ เปิดที่อยู่ที่แสดงบน iPhone ในเบราว์เซอร์ของคอมพิวเตอร์แล้วเลือกไฟล์ เปิดหน้าจอถ่ายโอนค้างไว้จนเสร็จ</p></details><details><summary>เพิ่มโฟลเดอร์</summary><p>เมื่อเพิ่มเพลง ระบบจะคัดลอกไฟล์ไปยัง Flamingo หากเพิ่มโฟลเดอร์ ไฟล์จะอยู่ที่เดิม หากย้ายโฟลเดอร์ โปรดเพิ่มอีกครั้ง</p></details><details><summary>เชื่อมต่อเซิร์ฟเวอร์</summary><p>เลือก SMB, WebDAV, Jellyfin หรือเลือก Subsonic สำหรับ Navidrome ป้อนที่อยู่เซิร์ฟเวอร์แล้วลงชื่อเข้าใช้ หากใช้เซิร์ฟเวอร์ที่บ้าน โปรดอนุญาตให้เข้าถึงเครือข่ายภายใน</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>สัญญาอนุญาตโอเพนซอร์ส</h2><p class="path">การตั้งค่า → เกี่ยวกับ → สัญญาอนุญาตโอเพนซอร์ส</p></div>

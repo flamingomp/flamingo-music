@@ -46,18 +46,6 @@
   <div class="copy">
    <h1 lang="en">Flamingo</h1>
    <p class="lead">在 iPhone 上听本地音乐，也能连接 NAS、Jellyfin 和 Navidrome。无需注册。</p>
-   <div class="listen">
-    <audio src="stereo.m4a" preload="metadata"></audio>
-    <button class="play" aria-label="播放" data-play="播放" data-pause="暂停">
-     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
-     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
-    </button>
-    <div class="track">
-     <label class="caption" for="seek">左右声道测试 <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
-     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
-    </div>
-   </div>
-   <p role="alert" hidden><a href="stereo.m4a">左右声道测试</a></p>
   </div>
   <div class="deck" data-mode="vinyl">
    <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
@@ -71,7 +59,7 @@
  <div class="wrap">
   <section class="help" id="help">
    <div><h2>使用帮助</h2><p class="path">设置 → 曲库 → 添加音乐</p><a class="contact" dir="ltr" href="mailto:flamingomp@outlook.com">flamingomp@outlook.com</a><p class="path">来信时请写上 iPhone 型号、iOS 和 App 版本，以及出问题前做了什么。请别发密码或私人服务器地址。</p></div>
-   <div><details><summary>电脑传歌</summary><p>让电脑和 iPhone 连上同一个可信的 Wi-Fi。用电脑浏览器打开手机上显示的地址，选好歌曲或文件夹。传完之前，手机请停留在传歌页面，别锁屏。</p></details><details><summary>添加文件夹</summary><p>添加歌曲会把文件复制到 Flamingo。添加文件夹会从原来的位置读歌，不占两份空间。移动文件夹后，记得重新添加。</p></details><details><summary>连接服务器</summary><p>选好 SMB、WebDAV 或 Jellyfin，输入服务器地址并登录。用 Navidrome 的话，选 Subsonic。连接家里的设备时，记得允许 Flamingo 访问本地网络。</p></details><details><summary>左右声道测试</summary><p>戴上耳机，先调低音量，再点播放。前 4 秒只有左耳有声音，接下来 4 秒换到右耳，最后是一段立体声音乐。</p></details></div>
+   <div><details><summary>电脑传歌</summary><p>让电脑和 iPhone 连上同一个可信的 Wi-Fi。用电脑浏览器打开手机上显示的地址，选好歌曲或文件夹。传完之前，手机请停留在传歌页面，别锁屏。</p></details><details><summary>添加文件夹</summary><p>添加歌曲会把文件复制到 Flamingo。添加文件夹会从原来的位置读歌，不占两份空间。移动文件夹后，记得重新添加。</p></details><details><summary>连接服务器</summary><p>选好 SMB、WebDAV 或 Jellyfin，输入服务器地址并登录。用 Navidrome 的话，选 Subsonic。连接家里的设备时，记得允许 Flamingo 访问本地网络。</p></details></div>
   </section>
   <section class="licenses" id="licenses">
    <div><h2>开源许可证</h2><p class="path">设置 → 关于 → 开源许可证</p></div>
