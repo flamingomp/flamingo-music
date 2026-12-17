@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="iPhone에 저장한 음악을 듣거나 NAS, Jellyfin, Navidrome에서 스트리밍하세요. Flamingo 계정은 필요하지 않습니다.">
+<meta name="theme-color" content="#f8f8f6">
+<title>Flamingo Music Player · iPhone용 음악 플레이어</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="ar" href="ar.html">
+<link rel="alternate" hreflang="pt-BR" href="pt-BR.html">
+<link rel="alternate" hreflang="id" href="id.html">
+<link rel="alternate" hreflang="ru" href="ru.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="vi" href="vi.html">
+<link rel="alternate" hreflang="tr" href="tr.html">
+<link rel="alternate" hreflang="th" href="th.html">
+<link rel="alternate" hreflang="it" href="it.html">
+<link rel="alternate" hreflang="pl" href="pl.html">
+<link rel="alternate" hreflang="nl" href="nl.html">
+<link rel="alternate" hreflang="hi" href="hi.html">
+<link rel="alternate" hreflang="ja" href="ja.html">
+<link rel="alternate" hreflang="ko" href="ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh-Hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="zh-Hant.html">
+<script src="language.js"></script>
+<script src="player.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+ <a href="ko.html" class="brand"><img src="icon.png" alt="Flamingo">iPhone용 음악 플레이어</a>
+ <nav>
+  <a href="#help">도움말</a><a href="#licenses">오픈 소스 라이선스</a>
+  <details>
+   <summary aria-label="한국어"><span>한국어</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+   <div><a dir="auto" lang="en" hreflang="en" href="en.html">English</a><a dir="auto" lang="es" hreflang="es" href="es.html">Español</a><a dir="auto" lang="fr" hreflang="fr" href="fr.html">Français</a><a dir="auto" lang="ar" hreflang="ar" href="ar.html">العربية</a><a dir="auto" lang="pt-BR" hreflang="pt-BR" href="pt-BR.html">Português</a><a dir="auto" lang="id" hreflang="id" href="id.html">Bahasa Indonesia</a><a dir="auto" lang="ru" hreflang="ru" href="ru.html">Русский</a><a dir="auto" lang="de" hreflang="de" href="de.html">Deutsch</a><a dir="auto" lang="vi" hreflang="vi" href="vi.html">Tiếng Việt</a><a dir="auto" lang="tr" hreflang="tr" href="tr.html">Türkçe</a><a dir="auto" lang="th" hreflang="th" href="th.html">ไทย</a><a dir="auto" lang="it" hreflang="it" href="it.html">Italiano</a><a dir="auto" lang="pl" hreflang="pl" href="pl.html">Polski</a><a dir="auto" lang="nl" hreflang="nl" href="nl.html">Nederlands</a><a dir="auto" lang="hi" hreflang="hi" href="hi.html">हिन्दी</a><a dir="auto" lang="ja" hreflang="ja" href="ja.html">日本語</a><a dir="auto" lang="ko" hreflang="ko" href="ko.html" aria-current="page">한국어</a><a dir="auto" lang="zh-Hans" hreflang="zh-Hans" href="zh-Hans.html">简体中文</a><a dir="auto" lang="zh-Hant" hreflang="zh-Hant" href="zh-Hant.html">繁體中文</a></div>
+  </details>
+ </nav>
+</header>
+<main>
+ <div class="hero"><div class="wrap stage">
+  <div class="copy">
+   <h1 lang="en">Flamingo</h1>
+   <p class="lead">iPhone에 저장한 음악을 듣거나 NAS, Jellyfin, Navidrome에서 스트리밍하세요. Flamingo 계정은 필요하지 않습니다.</p>
+   <div class="listen">
+    <audio src="stereo.m4a" preload="metadata"></audio>
+    <button class="play" aria-label="재생" data-play="재생" data-pause="일시 정지">
+     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
+     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
+    </button>
+    <div class="track">
+     <label class="caption" for="seek">스테레오 테스트 <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
+     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
+    </div>
+   </div>
+   <p role="alert" hidden><a href="stereo.m4a">스테레오 테스트</a></p>
+  </div>
+  <div class="deck" data-mode="vinyl">
+   <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
+   <div class="modes" role="group" aria-label="플레이어 스타일">
+    <button data-style="cover" aria-pressed="false">앨범 커버</button>
+    <button data-style="vinyl" aria-pressed="true">바이닐 레코드</button>
+    <button data-style="cd" aria-pressed="false">CD</button>
+   </div>
+  </div>
+ </div></div>
+ <div class="wrap">
+  <section class="help" id="help">
+   <div><h2>도움말</h2><p class="path">설정 → 보관함 → 음악 추가</p></div>
+   <div><details><summary>컴퓨터에서 전송</summary><p>두 기기를 신뢰할 수 있는 같은 Wi-Fi에 연결하세요. iPhone에 표시된 주소를 컴퓨터 브라우저에서 열고 파일을 선택하세요. 전송이 끝날 때까지 전송 화면을 열어 두세요.</p></details><details><summary>폴더 추가</summary><p>곡을 추가하면 Flamingo에 복사됩니다. 폴더를 추가하면 원래 위치에서 파일을 읽습니다. 폴더를 옮겼다면 다시 추가하세요.</p></details><details><summary>서버에 연결</summary><p>SMB, WebDAV, Jellyfin 중에서 선택하세요. Navidrome은 Subsonic을 선택하세요. 서버 주소를 입력하고 로그인하세요. 홈 서버에 연결하려면 로컬 네트워크 접근을 허용하세요.</p></details><details><summary>스테레오 테스트</summary><p>음량을 낮춘 뒤 재생하세요. 처음 4초는 왼쪽, 다음 4초는 오른쪽에서 소리가 납니다. 그다음에는 음악이 스테레오로 재생됩니다.</p></details></div>
+  </section>
+  <section class="licenses" id="licenses">
+   <div><h2>오픈 소스 라이선스</h2><p class="path">설정 → 정보 → 오픈 소스 라이선스</p></div>
+   <div><p>Flamingo에서 사용하는 라이브러리 <bdi dir="ltr">FFmpeg (LGPL 2.1+), AMSMB2 / libsmb2 (LGPL 2.1), TagLib (MPL 1.1)</bdi></p><ul><li><a href="licenses/ffmpeg.txt">FFmpeg</a></li><li><a href="licenses/smb.txt">AMSMB2 / libsmb2</a></li><li><a href="licenses/taglibswift.txt">TagLibSwift / TagLib / utfcpp</a></li><li><a href="licenses/swift-ssh-dependencies.txt">SwiftNIO SSH</a></li><li><a href="licenses/ogg.txt">Ogg</a></li><li><a href="licenses/opus.txt">Opus</a></li><li><a href="licenses/opusfile.txt">opusfile</a></li><li><a href="licenses/wavpack.txt">WavPack</a></li><li><a href="licenses/dsd2pcm.txt">dsd2pcm</a></li><li><a href="licenses/stb_vorbis.txt">stb_vorbis</a></li><li><a href="licenses/AutoEq.txt">AutoEq</a></li></ul></div>
+  </section>
+ </div>
+</main>
+<footer class="wrap">
+ <span>Flamingo Music Player</span>
+ <a href="#licenses">오픈 소스 라이선스</a><a href="#help">도움말</a>
+<small style="flex-basis:100%;line-height:1.6">GitHub Pages는 보안을 위해 IP 주소를 기록합니다. 보내 주신 이메일은 문의에 답변하는 데 사용합니다. <a style="display:inline;text-decoration:underline" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></small>
+</footer>
+</body>
+</html>

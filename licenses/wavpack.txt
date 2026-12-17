@@ -1,0 +1,69 @@
+                  Copyright (c) 1998 - 2024 David Bryant
+                          All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of Conifer Software nor the names of its contributors
+      may be used to endorse or promote products derived from this software
+      without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+wavpack — source-file notices
+
+The following source-file copyright notices are covered by the license terms shown above. Paths are relative to the corresponding vendored source directory.
+
+Copyright (c) 1998 - 2006 Conifer Software.
+unpack3.h
+
+Copyright (c) 1998 - 2013 Conifer Software.
+common_utils.c
+decorr_tables.h
+decorr_utils.c
+entropy_utils.c
+extra1.c
+extra2.c
+pack.c
+pack_dns.c
+pack_floats.c
+pack_utils.c
+read_words.c
+tag_utils.c
+tags.c
+unpack.c
+unpack3.c
+unpack3_open.c
+unpack3_seek.c
+unpack_floats.c
+unpack_seek.c
+unpack_utils.c
+write_words.c
+
+Copyright (c) 1998 - 2024 David Bryant.
+open_filename.c
+open_legacy.c
+open_raw.c
+open_utils.c
+wavpack.h
+wavpack_local.h
+wavpack_version.h
+
+Copyright (c) 2013 - 2024 David Bryant.
+pack_dsd.c
+unpack_dsd.c

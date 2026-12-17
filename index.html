@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Play the music on your iPhone, or stream it from a NAS, Jellyfin or Navidrome. No Flamingo account needed.">
+<meta name="theme-color" content="#f8f8f6">
+<title>Flamingo Music Player · Music player for iPhone</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="ar" href="ar.html">
+<link rel="alternate" hreflang="pt-BR" href="pt-BR.html">
+<link rel="alternate" hreflang="id" href="id.html">
+<link rel="alternate" hreflang="ru" href="ru.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="vi" href="vi.html">
+<link rel="alternate" hreflang="tr" href="tr.html">
+<link rel="alternate" hreflang="th" href="th.html">
+<link rel="alternate" hreflang="it" href="it.html">
+<link rel="alternate" hreflang="pl" href="pl.html">
+<link rel="alternate" hreflang="nl" href="nl.html">
+<link rel="alternate" hreflang="hi" href="hi.html">
+<link rel="alternate" hreflang="ja" href="ja.html">
+<link rel="alternate" hreflang="ko" href="ko.html">
+<link rel="alternate" hreflang="zh-Hans" href="zh-Hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="zh-Hant.html">
+<script src="language.js"></script>
+<script src="player.js" defer></script>
+</head>
+<body>
+<header class="wrap">
+ <a href="en.html" class="brand"><img src="icon.png" alt="Flamingo">Music player for iPhone</a>
+ <nav>
+  <a href="#help">Help</a><a href="#licenses">Open Source Licenses</a>
+  <details>
+   <summary aria-label="English"><span>English</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+   <div><a dir="auto" lang="en" hreflang="en" href="en.html" aria-current="page">English</a><a dir="auto" lang="es" hreflang="es" href="es.html">Español</a><a dir="auto" lang="fr" hreflang="fr" href="fr.html">Français</a><a dir="auto" lang="ar" hreflang="ar" href="ar.html">العربية</a><a dir="auto" lang="pt-BR" hreflang="pt-BR" href="pt-BR.html">Português</a><a dir="auto" lang="id" hreflang="id" href="id.html">Bahasa Indonesia</a><a dir="auto" lang="ru" hreflang="ru" href="ru.html">Русский</a><a dir="auto" lang="de" hreflang="de" href="de.html">Deutsch</a><a dir="auto" lang="vi" hreflang="vi" href="vi.html">Tiếng Việt</a><a dir="auto" lang="tr" hreflang="tr" href="tr.html">Türkçe</a><a dir="auto" lang="th" hreflang="th" href="th.html">ไทย</a><a dir="auto" lang="it" hreflang="it" href="it.html">Italiano</a><a dir="auto" lang="pl" hreflang="pl" href="pl.html">Polski</a><a dir="auto" lang="nl" hreflang="nl" href="nl.html">Nederlands</a><a dir="auto" lang="hi" hreflang="hi" href="hi.html">हिन्दी</a><a dir="auto" lang="ja" hreflang="ja" href="ja.html">日本語</a><a dir="auto" lang="ko" hreflang="ko" href="ko.html">한국어</a><a dir="auto" lang="zh-Hans" hreflang="zh-Hans" href="zh-Hans.html">简体中文</a><a dir="auto" lang="zh-Hant" hreflang="zh-Hant" href="zh-Hant.html">繁體中文</a></div>
+  </details>
+ </nav>
+</header>
+<main>
+ <div class="hero"><div class="wrap stage">
+  <div class="copy">
+   <h1 lang="en">Flamingo</h1>
+   <p class="lead">Play the music on your iPhone, or stream it from a NAS, Jellyfin or Navidrome. No Flamingo account needed.</p>
+   <div class="listen">
+    <audio src="stereo.m4a" preload="metadata"></audio>
+    <button class="play" aria-label="Play" data-play="Play" data-pause="Pause">
+     <svg class="start" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.8Q6 2 8.5 3.5l12 7q2.5 1.5 0 3l-12 7Q6 22 6 19.2Z"/></svg>
+     <svg class="pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
+    </button>
+    <div class="track">
+     <label class="caption" for="seek">Stereo check <span class="clock" dir="ltr"><time>0:00</time> / 0:26</span></label>
+     <input dir="ltr" id="seek" type="range" min="0" max="26" step=".1" value="0">
+    </div>
+   </div>
+   <p role="alert" hidden><a href="stereo.m4a">Stereo check</a></p>
+  </div>
+  <div class="deck" data-mode="vinyl">
+   <div class="art" aria-hidden="true"><div class="disc"></div><div class="sleeve"></div></div>
+   <div class="modes" role="group" aria-label="Player Style">
+    <button data-style="cover" aria-pressed="false">Album Cover</button>
+    <button data-style="vinyl" aria-pressed="true">Vinyl Record</button>
+    <button data-style="cd" aria-pressed="false">Compact Disc</button>
+   </div>
+  </div>
+ </div></div>
+ <div class="wrap">
+  <section class="help" id="help">
+   <div><h2>Help</h2><p class="path">Settings → Library → Add Music</p></div>
+   <div><details><summary>Transfer from Computer</summary><p>Connect both devices to the same trusted Wi-Fi. On your computer, open the address shown on your iPhone and choose the files to send. Keep the transfer screen open until it finishes.</p></details><details><summary>Add Folder</summary><p>Adding songs copies them into Flamingo. Adding a folder leaves the files where they are. If you move the folder, add it again.</p></details><details><summary>Connect to Server</summary><p>Choose SMB, WebDAV, Jellyfin or Subsonic for Navidrome. Enter the server address and sign in. For a server at home, allow local network access.</p></details><details><summary>Stereo check</summary><p>Turn the volume down before pressing play. You’ll hear the left channel for four seconds, the right for four, then music in stereo.</p></details></div>
+  </section>
+  <section class="licenses" id="licenses">
+   <div><h2>Open Source Licenses</h2><p class="path">Settings → About → Open Source Licenses</p></div>
+   <div><p>Flamingo uses <bdi dir="ltr">FFmpeg (LGPL 2.1+), AMSMB2 / libsmb2 (LGPL 2.1), TagLib (MPL 1.1)</bdi></p><ul><li><a href="licenses/ffmpeg.txt">FFmpeg</a></li><li><a href="licenses/smb.txt">AMSMB2 / libsmb2</a></li><li><a href="licenses/taglibswift.txt">TagLibSwift / TagLib / utfcpp</a></li><li><a href="licenses/swift-ssh-dependencies.txt">SwiftNIO SSH</a></li><li><a href="licenses/ogg.txt">Ogg</a></li><li><a href="licenses/opus.txt">Opus</a></li><li><a href="licenses/opusfile.txt">opusfile</a></li><li><a href="licenses/wavpack.txt">WavPack</a></li><li><a href="licenses/dsd2pcm.txt">dsd2pcm</a></li><li><a href="licenses/stb_vorbis.txt">stb_vorbis</a></li><li><a href="licenses/AutoEq.txt">AutoEq</a></li></ul></div>
+  </section>
+ </div>
+</main>
+<footer class="wrap">
+ <span>Flamingo Music Player</span>
+ <a href="#licenses">Open Source Licenses</a><a href="#help">Help</a>
+<small style="flex-basis:100%;line-height:1.6">GitHub Pages logs IP addresses for security. We use emails you send to answer your request. <a style="display:inline;text-decoration:underline" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></small>
+</footer>
+</body>
+</html>
