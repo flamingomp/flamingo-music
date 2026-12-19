@@ -1,0 +1,16 @@
+ogg — source-file notices
+
+The following source-file copyright notices are covered by the license terms shown above. Paths are relative to the corresponding vendored source directory.
+
+Copyright (c) 1994-2002 Xiph.Org Foundation
+ogg/os_types.h
+
+Copyright (c) 1994-2007 Xiph.Org Foundation
+ogg/ogg.h
+
+Copyright (c) 1994-2014 Xiph.Org Foundation
+bitwise.c
+
+Copyright (c) 1994-2018 Xiph.Org Foundation
+crctable.h
+framing.c
